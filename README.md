@@ -6,7 +6,7 @@ er an, wie viele Kerzen zum angezeigten Datum brennen.
 
 ## So startest du
 
-1. Nimm die GitHub-Einladung für dein persönliches Klassen-Repo an,
+1. Öffne dein persönliches Adventskranz-Repo,
    z. B. `01-Adventskranz`. Klone dein Repo auf deinen Rechner.
 2. Verwende **Unity 6000.3.24f1**. Für den Browser-Build brauchst du das Modul
    **Web Build Support** für diese Version. Prüfe das im Unity Hub unter
