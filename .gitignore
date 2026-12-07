@@ -1,0 +1,29 @@
+# Von Unity erzeugt
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# Builds
+/[Bb]uild/
+/[Bb]uilds/
+/WebGL-Build/
+
+# IDE-Dateien
+/.vs/
+/.vscode/
+/.idea/
+*.csproj
+*.sln
+*.slnx
+*.user
+*.pidb
+*.suo
+*.userprefs
+
+# Betriebssystem
+.DS_Store
+Thumbs.db
